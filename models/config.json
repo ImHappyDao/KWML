@@ -1,0 +1,22 @@
+{
+  "suspicious_listing_thresholds": {
+    "warning": 0.4,
+    "review_min_inclusive": 0.1,
+    "review_max_exclusive": 0.4
+  },
+  "photo_category_auto_input_threshold": 0.6,
+  "category_mae": {
+    "가방": 30715.0,
+    "노트북": 96751.80952380953,
+    "신발": 7934.757281553398,
+    "의류": 7512.7464788732395,
+    "휴대폰": 65164.43786982248
+  },
+  "photo_category_names": [
+    "가방",
+    "노트북",
+    "신발",
+    "의류",
+    "휴대폰"
+  ]
+}

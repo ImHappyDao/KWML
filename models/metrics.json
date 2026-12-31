@@ -1,0 +1,51 @@
+{
+  "price": {
+    "dataset_rows": 6000,
+    "test_rows": 595,
+    "metrics": {
+      "MAE": 42672.53781512605,
+      "RMSE": 76799.63726279883,
+      "R2": 0.9647433187864238
+    },
+    "category_mae": {
+      "가방": 30715.0,
+      "노트북": 96751.80952380953,
+      "신발": 7934.757281553398,
+      "의류": 7512.7464788732395,
+      "휴대폰": 65164.43786982248
+    }
+  },
+  "suspicious": {
+    "dataset_rows": 8000,
+    "test_rows": 1600,
+    "positive_rows": 200,
+    "threshold": 0.4,
+    "metrics": {
+      "accuracy": 0.985,
+      "precision": 0.9,
+      "recall": 0.45,
+      "f1": 0.6,
+      "roc_auc": 0.9676362179487179
+    },
+    "confusion_matrix": {
+      "TN": 1558,
+      "FP": 2,
+      "FN": 22,
+      "TP": 18
+    },
+    "features": [
+      "months_used",
+      "has_box",
+      "has_receipt",
+      "seller_rating",
+      "photo_count",
+      "desc_len",
+      "price",
+      "original_price",
+      "category",
+      "model",
+      "condition",
+      "region"
+    ]
+  }
+}

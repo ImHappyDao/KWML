@@ -1,0 +1,27 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Test, cache, and runtime files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/*.log
+
+# Original image data is kept out of the repository.
+/data/images/*
+!/data/images/attribution.csv
+/data/images/photos_real/
+/images/
+/photos_real/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
